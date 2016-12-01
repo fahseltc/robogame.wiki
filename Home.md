@@ -10,3 +10,7 @@ You play as a robot bartender. Various robot customers will come and request a c
 - throw customers outside of shield and cops (blue pixels) will take them away.
 - shield generator in the middle
 - maybe some type of combat or defense of the generator
+
+
+wd-40 and vodka
+absinthe and thermal paste
